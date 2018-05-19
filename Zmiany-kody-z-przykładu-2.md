@@ -1,5 +1,3 @@
-## Przykład 2
-
 Refactor przykładu 2 został zaproponowany w gałęzi `lifecode-ldi/example02`.
 
 Dwa etapy zmian zostały opisane w pliku changes.md
