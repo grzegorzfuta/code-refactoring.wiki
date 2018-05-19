@@ -8,4 +8,6 @@ Dwa etapy zmian zostały opisane w pliku changes.md
 
 W efekcie kod metody stał się czytelniejszy.
 
+
+
 **Ale to nie wszystko. Co co zaproponowalibyście dalej? Mając już prawie ogólną, może uniwersalną implementację generowania dowolnego wydruku - co można zrobić dalej?**
