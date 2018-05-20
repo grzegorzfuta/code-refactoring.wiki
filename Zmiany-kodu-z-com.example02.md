@@ -8,6 +8,6 @@ Dwa etapy zmian zostały opisane w pliku changes.md
 
 W efekcie kod metody stał się czytelniejszy.
 
-
+![DIFF metody, którą należy zrefaktorować](https://github.com/grzegorzfuta/code-refactoring/blob/lifecode-ldi/example02/assets/example02-diff.png)
 
 **Ale to nie wszystko. Co co zaproponowalibyście dalej? Mając już prawie ogólną, może uniwersalną implementację generowania dowolnego wydruku - co można zrobić dalej?**
