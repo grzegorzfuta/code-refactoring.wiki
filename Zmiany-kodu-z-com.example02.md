@@ -6,7 +6,7 @@ Dwa etapy zmian zostały opisane w pliku changes.md
 
 * [Example02 - iteracja 2](https://github.com/grzegorzfuta/code-refactoring/blob/a3d71a338c87871c17edf3c1be2ae9c2d3197186/src/main/java/com/example02/changes.md), commit a3d71a338c87871c17edf3c1be2ae9c2d3197186
 
-W efekcie kod metody stał się czytelniejszy.
+W efekcie kod metody stał się czytelniejszy (otwórz grafikę w nowej karcie, żeby zobaczyć obraz lepszej jakości).
 
 ![DIFF metody, którą należy zrefaktorować](https://github.com/grzegorzfuta/code-refactoring/blob/lifecode-ldi/example02/assets/example02-diff.png)
 
